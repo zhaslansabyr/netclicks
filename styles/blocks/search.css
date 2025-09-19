@@ -1,0 +1,31 @@
+.search {
+	background-color: #ff4949;
+	border-radius: 5px;
+	padding: 3px;
+	height: 50px;
+}
+
+.search-form {
+	display: flex;
+	column-gap: 20px;
+	height: 100%;
+}
+
+.search-form-input {
+	flex-grow: 1;
+	border-radius: 3px;
+	padding-left: 32px;
+	border: none;
+	outline: none;
+	font-size: 14px;
+}
+
+.search-form-button {
+	display: inline-flex;
+	align-items: center;
+	column-gap: 10px;
+	padding-right: 22px;
+	background-color: transparent;
+	color: #fff;
+	border: none;
+}
