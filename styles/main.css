@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@import url("./normalize.css");
+@import url("./variables.css");
+@import url("./globals.css");
+@import url("./utils.css");
+
+.header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-top: 34px;
+}
+
+.header-logo {
+	display: flex;
+	flex-direction: column;
+}
+
+.header-logo-title {
+	font-size: 24px;
+	font-weight: 700;
+}
+
+.header-logo-subtitle {
+	font-size: 12px;
+	font-weight: 300;
+}
+
+.header-sign-link {
+	font-size: 14px;
+	font-weight: 400;
+}
+
+.header-burger-button {
+	display: none;
+	width: 30px;
+	height: 30px;
+	background-color: transparent;
+	border: none;
+}
+
+@media (max-width: 768px) {
+	.header-sign-link {
+		display: none;
+	}
+
+	.header-burger-button {
+		display: block;
+    align-self: flex-start;
+	}
+}
